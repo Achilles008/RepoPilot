@@ -1,0 +1,71 @@
+{
+  "release": "RepoPilot S1 V3.1.4r",
+  "frozen_at_utc": "2026-12-19T15:13:32.736978+00:00",
+  "runtime_unchanged_from_measured_revision": true,
+  "development_archive_sha256": "2bfa758766b8fe8ca78aab644a4d8abb891e289deddcd06754dcf8aaa90c1443",
+  "configuration": {
+    "manifest_sha256": "22518dedac0471901b905a67fdec66a01e5c0ac1c517a642ce0dc2bdda86e7a8",
+    "evaluation_baseline": "paired-v312",
+    "revision": {
+      "agent.py": "3d4ed3b559f8d1d8da9ad581bc371d573f29ef0250fe8d8d4ef222443d61f153",
+      "release_reliability.py": "0e4cfb365e97f0b942348d889be80600fb88ed1f260914b83cb1617f357ff6c2",
+      "verification.py": "2a9fb6459c9ba406cb86e95ea3c6dcd844ecc132b7d2332a2ab1125ddeef6b52"
+    },
+    "measured_benchmark_config_sha256": "2ec525d730b68d8b98ac7c0737fb18ef7e1662cc2982621ab7d16d0c3529f99a"
+  },
+  "baseline_origin": "paired-v312 (reused locked 02e records)",
+  "baseline": {
+    "completed": 20,
+    "passed": 6,
+    "functional": 13,
+    "compatible": 17,
+    "invalid_or_interrupted": 0,
+    "success_rate": 0.3,
+    "median_seconds": 364.9615,
+    "median_tokens": 118158.5,
+    "total_tokens": 1944620,
+    "reported_token_cases": 20,
+    "tokens_per_success": 324103.3333333333
+  },
+  "rounds": [
+    {
+      "round": "paired-v314r-1",
+      "metrics": {
+        "completed": 20,
+        "passed": 11,
+        "functional": 17,
+        "compatible": 20,
+        "invalid_or_interrupted": 0,
+        "success_rate": 0.55,
+        "median_seconds": 434.243,
+        "median_tokens": 89157.5,
+        "total_tokens": 1910906,
+        "reported_token_cases": 20,
+        "tokens_per_success": 173718.72727272726
+      },
+      "comparison_json": "d852c3051811a2f9a11bbcde64d27f8ca62ce47688ab6f5288b7785f7e8d4780",
+      "comparison_csv": "ccc20bc7664ed7be9c6e87b36c29cdad2ccb0b76d207b212d20ec34dc8454cfb",
+      "evidence_archive": "98dd51362d4fc5f7955b17d9ff92986774ed5d65bd2113368a98fee0cb8b105d"
+    },
+    {
+      "round": "paired-v314r-2",
+      "metrics": {
+        "completed": 20,
+        "passed": 11,
+        "functional": 16,
+        "compatible": 18,
+        "invalid_or_interrupted": 0,
+        "success_rate": 0.55,
+        "median_seconds": 379.661,
+        "median_tokens": 89157.5,
+        "total_tokens": 1884453,
+        "reported_token_cases": 20,
+        "tokens_per_success": 171313.9090909091
+      },
+      "comparison_json": "6396e9d4e1b8101bf4bd8c308e7fd8adff4872a1aa121819fe64755e02b69cf2",
+      "comparison_csv": "5946c38fcdd9ad35434b2a9db1a0857da3afd3fd3ff4ff9e015705b3f27ccb86",
+      "evidence_archive": "b7ce5325698252626f35373c61cb8d1b4986fb4873c876c529c1333f4f1cb423"
+    }
+  ],
+  "public_configuration_note": "The public benchmark configuration uses an example service address."
+}

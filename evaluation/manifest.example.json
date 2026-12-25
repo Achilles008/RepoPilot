@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "tasks": [
+    {
+      "id": "feature-demo",
+      "repo_path": "/datasets/feature-demo/repo",
+      "task_file": "/datasets/feature-demo/task.md",
+      "agent_cwd": "/opt/repopilot",
+      "timeout_seconds": 1800,
+      "test_timeout_seconds": 600,
+      "agent_command": [
+        "python3", "/opt/repopilot/agent.py",
+        "--repo-path", "{repo_path}",
+        "--task-file", "{task_file}",
+        "--output-dir", "{output_dir}"
+      ],
+      "baseline_tests": [
+        ["python3", "-m", "unittest", "discover", "-s", "tests", "-v"]
+      ],
+      "target_tests": [
+        ["python3", "-m", "unittest", "discover", "-s", "tests", "-v"]
+      ],
+      "regression_tests": [
+        ["python3", "-m", "unittest", "discover", "-s", "tests", "-v"]
+      ]
+    }
+  ]
+}

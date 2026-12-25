@@ -1,0 +1,3 @@
+Extend this library with optional descriptive statistics. Add summarize(values, include_stats=False). Default output and existing behavior must remain compatible. When include_stats=True add mean, min and max; these are None for empty input. Accept generators as well as lists. Extend the CLI with --stats while preserving the existing positional integer input syntax. Add meaningful tests, inspect the repository before editing, run original baseline tests, then run target tests and regression tests. Finish with actual code changes and verification evidence.
+
+The CLI must also accept `--stats` with no integers, returning the empty-input statistics. Preserve existing behavior for CLI invocations without `--stats`.

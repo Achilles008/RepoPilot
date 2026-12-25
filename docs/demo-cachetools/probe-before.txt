@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/probe.py", line 36, in <module>
+    check()
+  File "/workspace/probe.py", line 6, in check
+    assert c.remaining_size == 100
+AttributeError: 'Cache' object has no attribute 'remaining_size'
+REPOPILOT_PROBE_MISSING_API

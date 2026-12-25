@@ -1,0 +1,41 @@
+version,task,status,functional,compatibility,exit_code,seconds,tokens,reason
+02e,boltons,failed,False,True,1,368.938,142623,Adaptive token reserve reached
+02e,cachetools-stats,passed,True,True,0,860.858,97449,Agent completed with current-state verification
+02e,cjson,passed,True,True,0,196.434,35125,Agent completed with current-state verification
+02e,click,failed,False,False,2,315.995,32993,TimeoutError: Model request budget exhausted across retries
+02e,click-exit-callbacks,passed,True,True,0,102.294,31788,Agent completed with current-state verification
+02e,dotenv-bare,passed,True,True,0,405.438,54119,Agent completed with current-state verification
+02e,humanfriendly-unit,failed,False,False,1,700.812,140298,Adaptive token reserve reached
+02e,humanize,failed,True,True,2,257.718,40849,TimeoutError: Model request budget exhausted across retries
+02e,iniconfig-export,failed,True,True,2,198.722,48933,RuntimeError: Model HTTP 502
+02e,itsdangerous-result,failed,False,True,1,300.393,139103,Adaptive token reserve reached
+02e,markupsafe,failed,False,True,1,491.532,138868,Adaptive token reserve reached
+02e,more-itertools,failed,True,True,1,380.01,140160,Adaptive token reserve reached
+02e,more-itertools-index,passed,True,True,0,177.847,74611,Agent completed with current-state verification
+02e,packaging,passed,True,True,0,319.714,75410,Agent completed with current-state verification
+02e,packaging-stable,failed,True,True,2,445.587,46141,TimeoutError: Model request budget exhausted across retries
+02e,pathspec-partition,failed,True,True,1,483.851,141726,Adaptive token reserve reached
+02e,six-chunking,failed,True,True,1,366.247,140917,Adaptive token reserve reached
+02e,tabulate-row-cap,failed,False,False,1,445.273,140519,Adaptive token reserve reached
+02e,tenacity-linear,failed,True,True,1,297.851,141343,Adaptive token reserve reached
+02e,tomli-bytes,failed,False,True,1,363.676,141645,Adaptive token reserve reached
+v3,boltons,failed,False,True,1,328.086,140810,Adaptive token reserve reached
+v3,cachetools-stats,passed,True,True,0,426.573,89483,Agent completed with current-state verification
+v3,cjson,failed,True,True,1,918.056,140222,Adaptive token reserve reached
+v3,click,passed,True,True,0,441.913,66417,Agent completed with current-state verification
+v3,click-exit-callbacks,passed,True,True,0,244.597,51566,Agent completed with current-state verification
+v3,dotenv-bare,failed,True,True,1,995.958,142083,Adaptive token reserve reached
+v3,humanfriendly-unit,passed,True,True,0,516.348,72577,Agent completed with current-state verification
+v3,humanize,passed,True,True,0,244.852,37281,Agent completed with current-state verification
+v3,iniconfig-export,passed,True,True,0,474.639,88832,Agent completed with current-state verification
+v3,itsdangerous-result,failed,True,True,1,382.17,142407,Adaptive token reserve reached
+v3,markupsafe,failed,False,True,1,354.491,140376,Adaptive token reserve reached
+v3,more-itertools,failed,True,True,1,451.755,144208,Adaptive token reserve reached
+v3,more-itertools-index,passed,True,True,0,193.318,47411,Agent completed with current-state verification
+v3,packaging,passed,True,True,0,204.32,27201,Agent completed with current-state verification
+v3,packaging-stable,failed,True,True,1,1118.21,143748,Adaptive token reserve reached
+v3,pathspec-partition,failed,True,True,1,808.278,141584,Adaptive token reserve reached
+v3,six-chunking,passed,True,True,0,111.474,36771,Agent completed with current-state verification
+v3,tabulate-row-cap,failed,False,True,1,554.583,136486,Adaptive token reserve reached
+v3,tenacity-linear,passed,True,True,0,577.249,75897,Agent completed with current-state verification
+v3,tomli-bytes,passed,True,True,0,137.926,45546,Agent completed with current-state verification

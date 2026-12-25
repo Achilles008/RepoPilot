@@ -1,0 +1,31 @@
+{
+  "case_id": "cachetools-stats",
+  "scope": "V3.1.4r first independent evaluation",
+  "strict_status": "passed",
+  "agent_exit_code": 0,
+  "target_before_exit_codes": [
+    1
+  ],
+  "target_after_exit_codes": [
+    0
+  ],
+  "regression_exit_codes": [
+    0
+  ],
+  "functional": true,
+  "compatibility": true,
+  "changed_files": [
+    "src/cachetools/__init__.py"
+  ],
+  "changed_protected_files": [],
+  "patch_replay_error": null,
+  "regression_summary": "======================= 216 passed, 15 warnings in 0.36s =======================",
+  "agent_seconds": 426.573,
+  "model_tokens_reported": 89483,
+  "behavioral_probe": {
+    "criterion_id": "R3.A1",
+    "kind": "changed",
+    "before": "missing_api",
+    "after": "passed"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "Qwen3.8-27B",
+  "workflow_v314": true,
+  "max_steps": 65,
+  "task_timeout": 1500,
+  "max_total_tokens": 160000,
+  "max_output_tokens": 4096,
+  "extra_body": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "temperature": 0
+  },
+  "max_context_chars": 20000
+}

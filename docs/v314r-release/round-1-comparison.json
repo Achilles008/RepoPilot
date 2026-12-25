@@ -1,0 +1,89 @@
+{
+  "paired_tasks": 20,
+  "present_in_both": 20,
+  "both_passed": 4,
+  "versions": {
+    "02e": {
+      "all_completed": {
+        "completed": 20,
+        "passed": 6,
+        "functional": 13,
+        "compatible": 17,
+        "invalid_or_interrupted": 0,
+        "success_rate": 0.3,
+        "median_seconds": 364.9615,
+        "median_tokens": 118158.5,
+        "total_tokens": 1944620,
+        "reported_token_cases": 20,
+        "tokens_per_success": 324103.3333333333
+      },
+      "paired": {
+        "completed": 20,
+        "passed": 6,
+        "functional": 13,
+        "compatible": 17,
+        "invalid_or_interrupted": 0,
+        "success_rate": 0.3,
+        "median_seconds": 364.9615,
+        "median_tokens": 118158.5,
+        "total_tokens": 1944620,
+        "reported_token_cases": 20,
+        "tokens_per_success": 324103.3333333333
+      },
+      "both_passed": {
+        "completed": 4,
+        "passed": 4,
+        "functional": 4,
+        "compatible": 4,
+        "invalid_or_interrupted": 0,
+        "success_rate": 1.0,
+        "median_seconds": 248.78050000000002,
+        "median_tokens": 75010.5,
+        "total_tokens": 279258,
+        "reported_token_cases": 4,
+        "tokens_per_success": 69814.5
+      }
+    },
+    "v3": {
+      "all_completed": {
+        "completed": 20,
+        "passed": 11,
+        "functional": 17,
+        "compatible": 20,
+        "invalid_or_interrupted": 0,
+        "success_rate": 0.55,
+        "median_seconds": 434.243,
+        "median_tokens": 89157.5,
+        "total_tokens": 1910906,
+        "reported_token_cases": 20,
+        "tokens_per_success": 173718.72727272726
+      },
+      "paired": {
+        "completed": 20,
+        "passed": 11,
+        "functional": 17,
+        "compatible": 20,
+        "invalid_or_interrupted": 0,
+        "success_rate": 0.55,
+        "median_seconds": 434.243,
+        "median_tokens": 89157.5,
+        "total_tokens": 1910906,
+        "reported_token_cases": 20,
+        "tokens_per_success": 173718.72727272726
+      },
+      "both_passed": {
+        "completed": 4,
+        "passed": 4,
+        "functional": 4,
+        "compatible": 4,
+        "invalid_or_interrupted": 0,
+        "success_rate": 1.0,
+        "median_seconds": 224.45850000000002,
+        "median_tokens": 49488.5,
+        "total_tokens": 215661,
+        "reported_token_cases": 4,
+        "tokens_per_success": 53915.25
+      }
+    }
+  }
+}

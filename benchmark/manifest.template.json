@@ -1,0 +1,220 @@
+{
+  "tasks": [
+    {
+      "id": "click",
+      "repo_path": "{benchmark_workspace}/repos/click",
+      "task_file": "{benchmark_source}/click.md",
+      "agent_cwd": "{agent_root}",
+      "agent_command": [
+        "{agent_root}/run_agent.sh",
+        "--repo-path",
+        "{repo_path}",
+        "--task-file",
+        "{task_file}",
+        "--output-dir",
+        "{output_dir}",
+        "--config",
+        "{agent_config}"
+      ],
+      "baseline_tests": [
+        [
+          "env",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "PYTHONPATH=src:benchdeps",
+          "python3",
+          "-m",
+          "pytest",
+          "-v",
+          "-o",
+          "addopts=",
+          "-p",
+          "no:cacheprovider",
+          "tests",
+          "-k",
+          "test_types or test_rc1"
+        ]
+      ],
+      "regression_tests": [
+        [
+          "env",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "PYTHONPATH=src:benchdeps",
+          "python3",
+          "-m",
+          "pytest",
+          "-v",
+          "-o",
+          "addopts=",
+          "-p",
+          "no:cacheprovider",
+          "tests",
+          "-k",
+          "test_types or test_rc1"
+        ]
+      ],
+      "target_tests": [
+        [
+          "env",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "python3",
+          "{benchmark_source}/click_acceptance.py"
+        ]
+      ],
+      "protected_paths": [
+        "tests/*.py",
+        "benchdeps/**/*",
+        "benchdeps/*"
+      ],
+      "require_changes": true,
+      "source": [
+        "pallets/click",
+        "8.1.8",
+        "33b16b4899d3deda7be154c0be415d898511abf928c988972cd97c4d90444a18"
+      ]
+    },
+    {
+      "id": "humanize",
+      "repo_path": "{benchmark_workspace}/repos/humanize",
+      "task_file": "{benchmark_source}/humanize.md",
+      "agent_cwd": "{agent_root}",
+      "agent_command": [
+        "{agent_root}/run_agent.sh",
+        "--repo-path",
+        "{repo_path}",
+        "--task-file",
+        "{task_file}",
+        "--output-dir",
+        "{output_dir}",
+        "--config",
+        "{agent_config}"
+      ],
+      "baseline_tests": [
+        [
+          "env",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "PYTHONPATH=src:benchdeps",
+          "python3",
+          "-m",
+          "pytest",
+          "-v",
+          "-o",
+          "addopts=",
+          "-p",
+          "no:cacheprovider",
+          "tests",
+          "-k",
+          "test_lists or test_number or test_rc1"
+        ]
+      ],
+      "regression_tests": [
+        [
+          "env",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "PYTHONPATH=src:benchdeps",
+          "python3",
+          "-m",
+          "pytest",
+          "-v",
+          "-o",
+          "addopts=",
+          "-p",
+          "no:cacheprovider",
+          "tests",
+          "-k",
+          "test_lists or test_number or test_rc1"
+        ]
+      ],
+      "target_tests": [
+        [
+          "env",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "python3",
+          "{benchmark_source}/humanize_acceptance.py"
+        ]
+      ],
+      "protected_paths": [
+        "tests/*.py",
+        "benchdeps/**/*",
+        "benchdeps/*"
+      ],
+      "require_changes": true,
+      "source": [
+        "python-humanize/humanize",
+        "4.11.0",
+        "10de5e6d35c8b5f5937d522f8dd5dc92502f1bce12a7c05e2e76497ecb6acf2f"
+      ]
+    },
+    {
+      "id": "packaging",
+      "repo_path": "{benchmark_workspace}/repos/packaging",
+      "task_file": "{benchmark_source}/packaging.md",
+      "agent_cwd": "{agent_root}",
+      "agent_command": [
+        "{agent_root}/run_agent.sh",
+        "--repo-path",
+        "{repo_path}",
+        "--task-file",
+        "{task_file}",
+        "--output-dir",
+        "{output_dir}",
+        "--config",
+        "{agent_config}"
+      ],
+      "baseline_tests": [
+        [
+          "env",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "PYTHONPATH=src:benchdeps",
+          "python3",
+          "-m",
+          "pytest",
+          "-v",
+          "-o",
+          "addopts=",
+          "-p",
+          "no:cacheprovider",
+          "tests",
+          "-k",
+          "test_utils or test_rc1"
+        ]
+      ],
+      "regression_tests": [
+        [
+          "env",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "PYTHONPATH=src:benchdeps",
+          "python3",
+          "-m",
+          "pytest",
+          "-v",
+          "-o",
+          "addopts=",
+          "-p",
+          "no:cacheprovider",
+          "tests",
+          "-k",
+          "test_utils or test_rc1"
+        ]
+      ],
+      "target_tests": [
+        [
+          "env",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "python3",
+          "{benchmark_source}/packaging_acceptance.py"
+        ]
+      ],
+      "protected_paths": [
+        "tests/*.py",
+        "benchdeps/**/*",
+        "benchdeps/*"
+      ],
+      "require_changes": true,
+      "source": [
+        "pypa/packaging",
+        "24.2",
+        "c448ea78de5134f5002a2aa2bb62a0fb4714bb4ab2d2b00bce8ed6ca22502d5a"
+      ]
+    }
+  ]
+}

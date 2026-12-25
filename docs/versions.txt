@@ -1,0 +1,7 @@
+InfiniLM 2c49ff037d5b8c4dc278847ea2cab9816d93eecd
+InfiniCore ad96d79e263618b96e4f95ddc86ddcbb8aa9bf4f
+InfiniRT 9efe3996ead72121413e17ea9edc0832a6316e64
+InfiniCCL 41d3cd01eecad1a4cd43f411630283d274e4759d
+InfiniOps 6d7d280180d10533698ec0bc5e98d907eb08b1f7
+NCCL 2.29.3 (select the build compatible with the deployment CUDA toolkit)
+ModelScope Qwen/Qwen3.8-27B

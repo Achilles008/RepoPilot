@@ -1,0 +1,70 @@
+{"seq": 2, "event": "baseline_from_task"}
+{"seq": 3, "event": "model_request", "step": 0}
+{"seq": 4, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 5, "event": "tool_start", "name": "repo_map"}
+{"seq": 6, "event": "tool_result", "name": "repo_map"}
+{"seq": 7, "event": "tool_start", "name": "discover_tests"}
+{"seq": 8, "event": "tool_result", "name": "discover_tests"}
+{"seq": 9, "event": "tool_start", "name": "retrieve_context"}
+{"seq": 11, "event": "tool_result", "name": "retrieve_context"}
+{"seq": 12, "event": "model_request", "step": 1}
+{"seq": 13, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 14, "event": "tool_start", "name": "read_file"}
+{"seq": 15, "event": "tool_result", "name": "read_file"}
+{"seq": 17, "event": "model_request", "step": 2}
+{"seq": 18, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 19, "event": "tool_start", "name": "run_command"}
+{"seq": 20, "event": "tool_result", "name": "run_command"}
+{"seq": 21, "event": "model_request", "step": 3}
+{"seq": 22, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 23, "event": "tool_start", "name": "record_plan"}
+{"seq": 24, "event": "tool_result", "name": "record_plan"}
+{"seq": 26, "event": "model_request", "step": 4}
+{"seq": 27, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 31, "event": "finalization_started"}
+{"seq": 32, "event": "model_request", "step": 5}
+{"seq": 33, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 34, "event": "tool_start", "name": "verify_probes"}
+{"seq": 35, "event": "tool_result", "name": "verify_probes"}
+{"seq": 38, "event": "model_request", "step": 6}
+{"seq": 39, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 42, "event": "finalization_started"}
+{"seq": 43, "event": "model_request", "step": 7}
+{"seq": 44, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 45, "event": "tool_start", "name": "verify_probes"}
+{"seq": 46, "event": "tool_result", "name": "verify_probes"}
+{"seq": 49, "event": "model_request", "step": 8}
+{"seq": 50, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 55, "event": "model_request", "step": 9}
+{"seq": 56, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 59, "event": "finalization_started"}
+{"seq": 60, "event": "model_request", "step": 10}
+{"seq": 61, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 62, "event": "tool_start", "name": "verify_probes"}
+{"seq": 63, "event": "tool_result", "name": "verify_probes"}
+{"seq": 64, "event": "model_request", "step": 11}
+{"seq": 65, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 66, "event": "tool_start", "name": "verify_probes"}
+{"seq": 67, "event": "tool_result", "name": "verify_probes"}
+{"seq": 68, "event": "model_request", "step": 12}
+{"seq": 69, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 70, "event": "tool_start", "name": "verify_probes"}
+{"seq": 71, "event": "tool_result", "name": "verify_probes"}
+{"seq": 73, "event": "model_request", "step": 13}
+{"seq": 74, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 75, "event": "tool_start", "name": "verify_probes"}
+{"seq": 76, "event": "tool_result", "name": "verify_probes"}
+{"seq": 78, "event": "model_request", "step": 14}
+{"seq": 79, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 80, "event": "tool_start", "name": "verify_probes"}
+{"seq": 81, "event": "tool_result", "name": "verify_probes"}
+{"seq": 83, "event": "model_request", "step": 15}
+{"seq": 84, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 85, "event": "tool_start", "name": "verify_probes"}
+{"seq": 86, "event": "tool_result", "name": "verify_probes"}
+{"seq": 88, "event": "model_request", "step": 16}
+{"seq": 89, "event": "model_response", "finish_reason": "tool_calls"}
+{"seq": 90, "event": "tool_start", "name": "verify_probes"}
+{"seq": 91, "event": "tool_result", "name": "verify_probes"}
+{"seq": 92, "event": "finalizer_auto_finish"}
+{"seq": 93, "event": "finish", "status": "locally_verified", "reason": "Agent completed with current-state verification", "exit_code": 0}

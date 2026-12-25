@@ -1,0 +1,14 @@
+--- a/src/cachetools/__init__.py
++++ b/src/cachetools/__init__.py
+@@ -134,6 +134,11 @@
+     def currsize(self):
+         """The current size of the cache."""
+         return self.__currsize
++
++    @property
++    def remaining_size(self):
++        """The remaining size of the cache."""
++        return self.maxsize - self.currsize
+ 
+     @staticmethod
+     def getsizeof(value):
