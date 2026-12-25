@@ -69,7 +69,7 @@ export INFINILM_RUNTIME=/path/to/restored-runtime
 CUDA_VISIBLE_DEVICES=0 MODEL_PATH=/path/to/Qwen3.8-27B MODEL_PORT=8000 ./start_model.sh
 ```
 
-### 2. 从另一个终端执行赛题规定的命令
+### 2. 从终端执行赛题规定的命令
 
 如果模型与 Agent 分开部署，将 `REPOPILOT_BASE_URL` 指向 Agent 能访问的 InfiniLM 服务。用 `GET /v1/models` 确认模型 ID。
 
@@ -98,6 +98,4 @@ python3 -m unittest discover -s tests -v
 
 源码包还附有可在独立副本运行的示例任务，演示同时修改库接口、命令行及测试。 [示例仓库](examples/starter/) · [示例任务](examples/verified-task.md) · [独立验收用法](evaluation/README.md)
 
-## 版本说明
 
-这份中期附件以 V3.1.4r 冻结版为基准整理，保留 Agent、推理接入、回归和评测源码，增加方案与代码索引、双轮数据及一项实测案例。随附的双轮成绩对应冻结源码。 [冻结记录](docs/v314r-release/freeze.json)
